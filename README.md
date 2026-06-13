@@ -1,0 +1,2 @@
+# Impulsescriptignore
+Scripts for roblox 
